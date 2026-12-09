@@ -1,0 +1,9 @@
+// Cloudflare Workers settings: serve this folder as a static website.
+// "name" must match the Worker's name in the Cloudflare dashboard.
+{
+  "name": "introspectmyanmar",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}

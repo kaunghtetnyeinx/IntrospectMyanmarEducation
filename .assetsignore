@@ -1,0 +1,7 @@
+# Files that should NOT be published on the website
+.git
+wrangler.jsonc
+.assetsignore
+.gitignore
+.wrangler
+node_modules
