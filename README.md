@@ -5,7 +5,8 @@ A responsive, single-page education consultancy landing page focused on helping 
 ## Files
 - `index.html` — page structure and content
 - `styles.css` — responsive neo-brutalist visual system
-- `script.js` — mobile navigation, current year, and demo form interaction
+- `script.js` — mobile navigation, renders partners & students, demo form
+- `data.js` — **edit this** to update Partner Universities and Students We've Helped
 
 ## Run locally
 Open `index.html` in a browser, or use a local development server:
