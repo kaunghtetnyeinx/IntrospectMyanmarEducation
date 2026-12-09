@@ -52,7 +52,7 @@ document.querySelectorAll("#partner-list .logo img").forEach((img) => {
   });
 });
 
-// Students we've helped (edit data.js) — sorted, biggest group first
+// Students we've helped (edit data.js) - sorted, biggest group first
 const groups = [...STUDENTS].sort((a, b) => b.students.length - a.students.length);
 const total = groups.reduce((sum, g) => sum + g.students.length, 0);
 const logoFor = (uni) => (PARTNERS.find((p) => p.name === uni) || {}).logo || "";
