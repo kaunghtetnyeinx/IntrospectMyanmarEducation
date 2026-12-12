@@ -15,7 +15,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Space Grotesk", "Noto Sans Myanmar", system-ui, sans-serif;
+  font-family: "Space Grotesk", system-ui, sans-serif;
   font-size: 17px;
   line-height: 1.6;
 }
@@ -33,11 +33,11 @@ p { margin: 0; }
   background: var(--paper);
   border-bottom: var(--line);
 }
-.header-inner { display: flex; align-items: center; gap: 16px; height: 72px; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; margin-right: auto; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; }
 .brand-logo { width: 60px; height: auto; display: block; }
 .brand-logo-small { width: 42px; }
-.brand-name { font-size: 18px; white-space: nowrap; }
+.brand-name { font-size: 18px; }
 .brand-name b { color: var(--orange); }
 .nav { display: flex; align-items: center; gap: 24px; font-weight: 500; font-size: 15px; }
 .nav a:not(.button):hover { color: var(--orange); }
@@ -72,9 +72,8 @@ h1 { font-size: clamp(38px, 6vw, 64px); letter-spacing: -.03em; }
 .quick-links li + li { border-top: var(--line); }
 .quick-links a { display: flex; align-items: center; gap: 14px; padding: 16px 20px; font-weight: 600; }
 .quick-links a:hover { background: var(--orange-soft); }
-.quick-links span { color: var(--orange); font-size: 14px; flex-shrink: 0; white-space: nowrap; }
+.quick-links span { color: var(--orange); font-size: 14px; }
 .quick-links i { margin-left: auto; font-style: normal; }
-.quick-links b { font-weight: inherit; }
 
 /* Sections */
 .section { padding: 80px 0; border-bottom: var(--line); }
@@ -238,33 +237,4 @@ h1 { font-size: clamp(38px, 6vw, 64px); letter-spacing: -.03em; }
   .hero { padding: 48px 0 56px; }
   .section { padding: 56px 0; }
   .card { padding: 22px; }
-}
-
-/* Language switch */
-.lang-toggle {
-  background: var(--white); color: var(--ink);
-  border: var(--line); padding: 6px 12px;
-  font-weight: 600; font-size: 14px; line-height: 1.4;
-  cursor: pointer; white-space: nowrap;
-}
-.lang-toggle:hover { background: var(--orange-soft); }
-.footer .brand { margin-right: 0; }
-
-/* Burmese text: its letters stack above and below the line, so give them room */
-html[lang="my"] body { font-family: "Noto Sans Myanmar", "Space Grotesk", system-ui, sans-serif; line-height: 1.8; overflow-wrap: anywhere; }
-html[lang="my"] h1, html[lang="my"] h2, html[lang="my"] h3 { line-height: 1.6; letter-spacing: 0; }
-html[lang="my"] h1 { font-size: clamp(26px, 4.5vw, 46px); }
-html[lang="my"] .section-head h2, html[lang="my"] .section-dark h2 { font-size: clamp(26px, 3.4vw, 36px); }
-html[lang="my"] .eyebrow { letter-spacing: 0; }
-html[lang="my"] .nav { gap: 18px; font-size: 15px; }
-html[lang="my"] .nav a { white-space: nowrap; }
-@media (min-width: 961px) and (max-width: 1180px) {
-  html[lang="my"] .nav { gap: 12px; font-size: 13px; }
-}
-@media (max-width: 600px) {
-  .header-inner { gap: 10px; }
-  .brand { gap: 8px; min-width: 0; }
-  .brand-logo { width: 44px; }
-  .brand-name { font-size: 15px; white-space: normal; line-height: 1.2; }
-  .lang-toggle { padding: 5px 9px; font-size: 13px; }
 }
