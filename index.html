@@ -7,7 +7,7 @@
   <title>Introspect Myanmar - Study in Malaysia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="images/favicon-64.png">
   <link rel="apple-touch-icon" href="images/favicon-180.png">
   <link rel="stylesheet" href="styles.css">
@@ -20,15 +20,16 @@
         <img class="brand-logo" src="images/logo-mark.png" alt="" width="60" height="46">
         <span class="brand-name">Introspect <b>Myanmar</b></span>
       </a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       <nav class="nav" aria-label="Main navigation">
-        <a href="#services">Our Services</a>
-        <a href="#partners">Partner Universities</a>
-        <a href="#students">Our Students</a>
-        <a href="#how">How It Works</a>
-        <a href="#faq">FAQ</a>
-        <a class="button button-small" href="#contact">Contact Us</a>
+        <a href="#services" data-i18n="nav.services">Our Services</a>
+        <a href="#partners" data-i18n="nav.partners">Partner Universities</a>
+        <a href="#students" data-i18n="nav.students">Our Students</a>
+        <a href="#how" data-i18n="nav.how">How It Works</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a class="button button-small" href="#contact" data-i18n="nav.contact">Contact Us</a>
       </nav>
+      <button class="lang-toggle" type="button" id="lang-toggle"></button>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
   </header>
 
@@ -38,20 +39,20 @@
     <section class="hero">
       <div class="container hero-inner">
         <div>
-          <p class="eyebrow">Myanmar → Malaysia · Education Consultancy</p>
-          <h1>Study in Malaysia.<br><span class="accent">We help you apply.</span></h1>
-          <p class="lead">Introspect Myanmar helps students choose the right university and course in Malaysia, prepare their application, and get ready to move.</p>
+          <p class="eyebrow" data-i18n="hero.eyebrow">Myanmar → Malaysia · Education Consultancy</p>
+          <h1 data-i18n="hero.title">Study in Malaysia.<br><span class="accent">We help you apply.</span></h1>
+          <p class="lead" data-i18n="hero.lead">Introspect Myanmar helps students choose the right university and course in Malaysia, prepare their application, and get ready to move.</p>
           <div class="hero-actions">
-            <a class="button" href="#contact">Book a Free Chat</a>
-            <a class="button button-outline" href="#partners">See Partner Universities</a>
+            <a class="button" href="#contact" data-i18n="hero.cta">Book a Free Chat</a>
+            <a class="button button-outline" href="#partners" data-i18n="hero.cta2">See Partner Universities</a>
           </div>
         </div>
         <ul class="quick-links">
-          <li><a href="#services"><span>01</span> Our Services <i>→</i></a></li>
-          <li><a href="#partners"><span>02</span> Partner Universities <i>→</i></a></li>
-          <li><a href="#students"><span>03</span> Students We've Helped <i>→</i></a></li>
-          <li><a href="#how"><span>04</span> How It Works <i>→</i></a></li>
-          <li><a href="#contact"><span>05</span> Contact Us <i>→</i></a></li>
+          <li><a href="#services"><span>01</span> <b data-i18n="quick.services">Our Services</b> <i>→</i></a></li>
+          <li><a href="#partners"><span>02</span> <b data-i18n="quick.partners">Partner Universities</b> <i>→</i></a></li>
+          <li><a href="#students"><span>03</span> <b data-i18n="quick.students">Students We've Helped</b> <i>→</i></a></li>
+          <li><a href="#how"><span>04</span> <b data-i18n="quick.how">How It Works</b> <i>→</i></a></li>
+          <li><a href="#contact"><span>05</span> <b data-i18n="quick.contact">Contact Us</b> <i>→</i></a></li>
         </ul>
       </div>
     </section>
@@ -60,16 +61,16 @@
     <section class="section" id="services">
       <div class="container">
         <div class="section-head">
-          <h2>Our Services</h2>
-          <p>Everything you need, from choosing a course to arriving in Malaysia.</p>
+          <h2 data-i18n="services.title">Our Services</h2>
+          <p data-i18n="services.sub">Everything you need, from choosing a course to arriving in Malaysia.</p>
         </div>
         <div class="grid grid-3">
-          <article class="card"><div class="icon">🎓</div><h3>University &amp; Course Selection</h3><p>We look at your grades, interests and budget, then shortlist universities and courses that fit you.</p></article>
-          <article class="card"><div class="icon">📝</div><h3>Application Submission</h3><p>We help you fill in and submit your application to your chosen universities, and follow up on it.</p></article>
-          <article class="card"><div class="icon">📂</div><h3>Document Preparation</h3><p>Transcripts, certificates, passport, English test results - we tell you what's needed and check it's complete.</p></article>
-          <article class="card"><div class="icon">🛂</div><h3>Student Visa Guidance</h3><p>We guide you through the student pass (EMGS) process with your university, step by step.</p></article>
-          <article class="card"><div class="icon">🏠</div><h3>Accommodation &amp; Arrival</h3><p>Help finding a place to stay and planning your airport pickup and first days in Malaysia.</p></article>
-          <article class="card"><div class="icon">✈️</div><h3>Pre-Departure Briefing</h3><p>What to pack, costs to expect, and what life as a student in Malaysia is really like.</p></article>
+          <article class="card"><div class="icon">🎓</div><h3 data-i18n="services.s1.title">University &amp; Course Selection</h3><p data-i18n="services.s1.text">We look at your grades, interests and budget, then shortlist universities and courses that fit you.</p></article>
+          <article class="card"><div class="icon">📝</div><h3 data-i18n="services.s2.title">Application Submission</h3><p data-i18n="services.s2.text">We help you fill in and submit your application to your chosen universities, and follow up on it.</p></article>
+          <article class="card"><div class="icon">📂</div><h3 data-i18n="services.s3.title">Document Preparation</h3><p data-i18n="services.s3.text">Transcripts, certificates, passport, English test results - we tell you what's needed and check it's complete.</p></article>
+          <article class="card"><div class="icon">🛂</div><h3 data-i18n="services.s4.title">Student Visa Guidance</h3><p data-i18n="services.s4.text">We guide you through the student pass (EMGS) process with your university, step by step.</p></article>
+          <article class="card"><div class="icon">🏠</div><h3 data-i18n="services.s5.title">Accommodation &amp; Arrival</h3><p data-i18n="services.s5.text">Help finding a place to stay and planning your airport pickup and first days in Malaysia.</p></article>
+          <article class="card"><div class="icon">✈️</div><h3 data-i18n="services.s6.title">Pre-Departure Briefing</h3><p data-i18n="services.s6.text">What to pack, costs to expect, and what life as a student in Malaysia is really like.</p></article>
         </div>
       </div>
     </section>
@@ -78,8 +79,8 @@
     <section class="section section-alt" id="partners">
       <div class="container">
         <div class="section-head">
-          <h2>Partner Universities</h2>
-          <p>Universities in Malaysia we work with to help Myanmar students apply.</p>
+          <h2 data-i18n="partners.title">Partner Universities</h2>
+          <p data-i18n="partners.sub">Universities in Malaysia we work with to help Myanmar students apply.</p>
         </div>
         <div class="grid grid-3" id="partner-list"></div>
       </div>
@@ -89,17 +90,17 @@
     <section class="section" id="students">
       <div class="container">
         <div class="section-head">
-          <h2>Students We've Helped</h2>
-          <p>Students from Myanmar now studying in Malaysia with our support.</p>
+          <h2 data-i18n="students.title">Students We've Helped</h2>
+          <p data-i18n="students.sub">Students from Myanmar now studying in Malaysia with our support.</p>
         </div>
         <div class="students-summary">
           <div class="stat">
             <span class="stat-number" id="student-total">0</span>
-            <span class="stat-label">students placed at<br><b id="student-unis">0</b> universities in Malaysia</span>
+            <span class="stat-label" data-i18n="students.stat">students placed at<br><b id="student-unis">0</b> universities in Malaysia</span>
           </div>
           <div class="chart card">
-            <h3>Students by university</h3>
-            <p class="chart-hint">Tap a university to see student names.</p>
+            <h3 data-i18n="students.chart">Students by university</h3>
+            <p class="chart-hint" data-i18n="students.hint">Tap a university to see student names.</p>
             <div id="student-chart"></div>
           </div>
         </div>
@@ -110,14 +111,14 @@
     <section class="section section-alt" id="how">
       <div class="container">
         <div class="section-head">
-          <h2>How It Works</h2>
-          <p>Four simple steps.</p>
+          <h2 data-i18n="how.title">How It Works</h2>
+          <p data-i18n="how.sub">Four simple steps.</p>
         </div>
         <ol class="steps">
-          <li><span>1</span><h3>Talk to us</h3><p>Tell us what you want to study, your budget and when you want to start.</p></li>
-          <li><span>2</span><h3>Choose a university</h3><p>We compare options with you and pick the best fit.</p></li>
-          <li><span>3</span><h3>Apply</h3><p>We help prepare your documents and submit your application.</p></li>
-          <li><span>4</span><h3>Get ready to go</h3><p>Visa, accommodation and pre-departure support.</p></li>
+          <li><span>1</span><h3 data-i18n="how.s1.title">Talk to us</h3><p data-i18n="how.s1.text">Tell us what you want to study, your budget and when you want to start.</p></li>
+          <li><span>2</span><h3 data-i18n="how.s2.title">Choose a university</h3><p data-i18n="how.s2.text">We compare options with you and pick the best fit.</p></li>
+          <li><span>3</span><h3 data-i18n="how.s3.title">Apply</h3><p data-i18n="how.s3.text">We help prepare your documents and submit your application.</p></li>
+          <li><span>4</span><h3 data-i18n="how.s4.title">Get ready to go</h3><p data-i18n="how.s4.text">Visa, accommodation and pre-departure support.</p></li>
         </ol>
       </div>
     </section>
@@ -126,13 +127,13 @@
     <section class="section" id="faq">
       <div class="container narrow">
         <div class="section-head">
-          <h2>Frequently Asked Questions</h2>
+          <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
         </div>
         <div class="faq-list">
-          <details><summary>Can you help me choose a university in Malaysia?</summary><p>Yes. We look at your academic background, preferred course, budget and goals, then help you shortlist suitable universities. Final admission decisions are made by each university.</p></details>
-          <details><summary>What documents will I need?</summary><p>It depends on the university and course. Usually: academic transcripts, certificates, passport, passport photos and English test results (if required). We'll give you the exact checklist.</p></details>
-          <details><summary>Can you help with the student visa?</summary><p>Yes, we guide you through the process. Visa approval is decided by the Malaysian authorities and cannot be guaranteed.</p></details>
-          <details><summary>When should I start?</summary><p>As early as possible - ideally 4-6 months before your intake. Contact us and we'll plan a timeline with you.</p></details>
+          <details><summary data-i18n="faq.q1">Can you help me choose a university in Malaysia?</summary><p data-i18n="faq.a1">Yes. We look at your academic background, preferred course, budget and goals, then help you shortlist suitable universities. Final admission decisions are made by each university.</p></details>
+          <details><summary data-i18n="faq.q2">What documents will I need?</summary><p data-i18n="faq.a2">It depends on the university and course. Usually: academic transcripts, certificates, passport, passport photos and English test results (if required). We'll give you the exact checklist.</p></details>
+          <details><summary data-i18n="faq.q3">Can you help with the student visa?</summary><p data-i18n="faq.a3">Yes, we guide you through the process. Visa approval is decided by the Malaysian authorities and cannot be guaranteed.</p></details>
+          <details><summary data-i18n="faq.q4">When should I start?</summary><p data-i18n="faq.a4">As early as possible - ideally 4-6 months before your intake. Contact us and we'll plan a timeline with you.</p></details>
         </div>
       </div>
     </section>
@@ -141,11 +142,11 @@
     <section class="section section-dark" id="contact">
       <div class="container contact-inner">
         <div>
-          <h2>Contact Us</h2>
-          <p class="lead">Tell us a little about what you want to study. We'll get back to you to plan your next step.</p>
+          <h2 data-i18n="contact.title">Contact Us</h2>
+          <p class="lead" data-i18n="contact.lead">Tell us a little about what you want to study. We'll get back to you to plan your next step.</p>
           <ul class="contact-details">
-            <li><b>Email</b> <a href="mailto:introspectmyanmar@gmail.com">introspectmyanmar@gmail.com</a></li>
-            <li><b>Phone · WhatsApp · Telegram · Viber</b>
+            <li><b data-i18n="contact.email">Email</b> <a href="mailto:introspectmyanmar@gmail.com">introspectmyanmar@gmail.com</a></li>
+            <li><b data-i18n="contact.phone">Phone · WhatsApp · Telegram · Viber</b>
               <div class="phone-row"><a href="tel:+601128139262">+60 11-2813 9262</a>
                 <span class="chat-links"><a href="https://wa.me/601128139262" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/+601128139262" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B601128139262">Viber</a></span></div>
               <div class="phone-row"><a href="tel:+60149064367">+60 14-906 4367</a>
@@ -156,23 +157,25 @@
         </div>
         <form class="contact-form" id="enquiry-form" action="https://formspree.io/f/mdkrypnb" method="POST">
           <input type="hidden" name="_subject" value="New study enquiry from the website">
-          <label for="name">Your name</label>
+          <input type="hidden" name="language" id="form-language" value="English">
+          <label for="name" data-i18n="form.name">Your name</label>
           <input id="name" name="name" type="text" required>
-          <label for="contact">Email or phone</label>
+          <label for="contact" data-i18n="form.contact">Email or phone</label>
           <input id="contact" name="contact" type="text" required>
-          <label for="interest">What do you want to study?</label>
+          <label for="interest" data-i18n="form.interest">What do you want to study?</label>
+          <!-- The value="" stays in English so enquiry emails are always in English -->
           <select id="interest" name="interest" required>
-            <option value="">Choose one</option>
-            <option>Foundation / Pre-university</option>
-            <option>Diploma</option>
-            <option>Bachelor's degree</option>
-            <option>Master's degree</option>
-            <option>PhD / Research</option>
-            <option>Not sure yet</option>
+            <option value="" data-i18n="form.choose">Choose one</option>
+            <option value="Foundation / Pre-university" data-i18n="form.foundation">Foundation / Pre-university</option>
+            <option value="Diploma" data-i18n="form.diploma">Diploma</option>
+            <option value="Bachelor's degree" data-i18n="form.bachelor">Bachelor's degree</option>
+            <option value="Master's degree" data-i18n="form.master">Master's degree</option>
+            <option value="PhD / Research" data-i18n="form.phd">PhD / Research</option>
+            <option value="Not sure yet" data-i18n="form.unsure">Not sure yet</option>
           </select>
-          <label for="message">Message (optional)</label>
-          <textarea id="message" name="message" rows="3" placeholder="Preferred course, intake, questions..."></textarea>
-          <button class="button" type="submit">Send Enquiry</button>
+          <label for="message" data-i18n="form.message">Message (optional)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Preferred course, intake, questions..." data-i18n-placeholder="form.placeholder"></textarea>
+          <button class="button" type="submit" data-i18n="form.submit">Send Enquiry</button>
           <p class="form-note" id="form-note"></p>
         </form>
       </div>
@@ -186,15 +189,16 @@
         <span>© <span id="year"></span> Introspect Myanmar</span>
       </a>
       <nav>
-        <a href="#services">Services</a>
-        <a href="#partners">Partners</a>
-        <a href="#students">Students</a>
-        <a href="#contact">Contact</a>
+        <a href="#services" data-i18n="footer.services">Services</a>
+        <a href="#partners" data-i18n="footer.partners">Partners</a>
+        <a href="#students" data-i18n="footer.students">Students</a>
+        <a href="#contact" data-i18n="footer.contact">Contact</a>
       </nav>
     </div>
   </footer>
 
   <script src="data.js"></script>
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
